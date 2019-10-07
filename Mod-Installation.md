@@ -1,11 +1,11 @@
 ### How to Install Mods
 Most mod files for Code Vein are usually in **.pak** format.
 
-//Screenshot of a .pak mod
+![A .pak mod](https://cdn.discordapp.com/attachments/113148557258657792/630647572746469386/unknown.png)
 
 However, if you've downloaded a mod from NexusMods, it probably came in a **.zip** or **.rar**.
 
-//Screenshot of of a .rar archive
+![A .zip archive](https://cdn.discordapp.com/attachments/113148557258657792/630647699812778024/unknown.png)
 
 In which case to get the **.pak** mod you will need to extract the **.zip** or **.rar** archive with [7zip](https://www.7-zip.org/) or [WinRar](https://www.rarlab.com/download.htm). Either will work.
 
@@ -15,11 +15,11 @@ Once there, navigate to the `\CODE VEIN\CodeVein\Content\Paks\` folder.
 
 This is where you will create a folder named `~mods` if you do not already have one.
 
-<Screenshot of creating ~mods folder>
+![The ~mods folder](https://cdn.discordapp.com/attachments/113148557258657792/630648666272563200/unknown.png)
 
 Now, copy your **.pak** mod into the `~mods` folder and relaunch the game.
 
-<Screenshot of .pak in ~mods folder showing full path>
+![A properly installed mod](https://cdn.discordapp.com/attachments/113148557258657792/630648203850809345/unknown.png)
 
 ### Where to Download Mods
 
