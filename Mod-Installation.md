@@ -27,6 +27,6 @@ Mods for Code Vein can be found on [https://www.nexusmods.com/codevein](https://
 
 ### Mod Etiquette and Help
 
-If you are having trouble installing a mod, you may ask in for help in the #mod-installation-help channel of the [Discord](https://discord.gg/XksExFv)
+If you are having trouble installing a mod, you may ask in for help in the #mod-installation-help channel of the [Discord](https://discord.gg/XksExFv).
 
 Please do not message mod makers asking for help installing their mods unless you are certain there is a problem with the mod itself.
