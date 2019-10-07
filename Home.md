@@ -14,7 +14,7 @@ At the time of writing this guide, there is no official stance from the develope
 [Click here to be taken to the Mod Installation guide.](https://github.com/KarbonAKitt/CVWiki/wiki/Mod-Installation)
 
 ### For creating mods:
-Click here to be taken to the Getting Started page of mod creation.
+[Click here to be taken to the Getting Started page of mod creation.](https://github.com/KarbonAKitt/CVWiki/wiki/Getting-Started)
 
 ### For everything else:
 Use the sidebar to find the guide you need. If you still have questions feel free to join us in our [Discord](https://discord.gg/XksExFv) and ask any questions you may have.
