@@ -32,9 +32,10 @@ Tools needed:
 * press TAB to do into edit mode
 * press ctrl + I to invert selection (at this point only the original mesh should be selected)
 * press X to delete and then press V to delete vertices
-* Delete the UV_SINGLE UV Map
 
 ![](https://i.imgur.com/aXZpgIi.gif)
+
+* Delete the UV_SINGLE UV Map
 
 ![](https://i.imgur.com/3SdFMP6.png)
 
