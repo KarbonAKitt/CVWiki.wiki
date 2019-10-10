@@ -34,6 +34,8 @@ Tools needed:
 * press X to delete and then press V to delete vertices
 * Delete the UV_SINGLE UV Map
 
+![](https://i.imgur.com/aXZpgIi.gif)
+
 ![](https://i.imgur.com/3SdFMP6.png)
 
 5.- Export as FBX with the correct settings:
