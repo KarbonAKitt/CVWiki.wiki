@@ -24,6 +24,7 @@ Tools needed:
 
 4.- 
 * Select the mesh you are replacing, go to edit mode and deselect all
+* Go into OBJECT MODE
 * Select the original mesh
 * Select the replacement mesh
 * shift + right click on the original weapon mesh
