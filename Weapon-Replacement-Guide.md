@@ -65,7 +65,8 @@ Tools needed:
 10.- When done click 
 
 * SAVE ALL
-* Go to settings in the TOP BAR, click PROJECT SETTINGS
+* Go to SETTINGS in the TOP BAR
+* Go to PROJECT SETTINGS
 * Go to PACKAGING
 * UNCHECK USE PAK FILE
 * Go to FILE -> PACKAGE PROJECT -> WINDOWS -> Windows (64 Bits)
