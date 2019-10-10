@@ -49,9 +49,26 @@ Tools needed:
 
 8.- Create the appropriate references, drag the textures in the correct folder path in unreal engine:
 
+* PHAT: Physics Asset
+* Shadow: Physics Asset
+* MI: Material Instance
+* PPABP: Animation Blueprint
+
 ![](https://i.imgur.com/tbxxzYi.png)
 
 ![](https://i.imgur.com/y9CmWMZ.png)
+
+9.- Double click the mesh file and fill the blanks inside:
+
+![](https://i.imgur.com/9kytLcz.png)
+
+10.- When done click 
+
+* SAVE ALL
+* Go to settings in the TOP BAR, click PROJECT SETTINGS
+* Go to PACKAGING
+* UNCHECK USE PAK FILE
+* Go to FILE -> PACKAGE PROJECT -> WINDOWS -> Windows (64 Bits)
 
 
 
