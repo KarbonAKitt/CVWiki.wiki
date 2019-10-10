@@ -35,5 +35,25 @@ Tools needed:
 
 ![](https://i.imgur.com/3SdFMP6.png)
 
+5.- Export as FBX with the correct settings:
+
+![](https://i.imgur.com/VSXwCzB.png)
+
+6.- Open Unreal Engine 4.18.X and create a new project.
+
+![](https://i.imgur.com/8Ir82AY.png)
+
+7.- Import the FBX into unreal engine with the correct import settings:
+
+![](https://i.imgur.com/fMpEVua.png)
+
+8.- Create the appropriate references:
+
+![](https://i.imgur.com/tbxxzYi.png)
+
+![](https://i.imgur.com/y9CmWMZ.png)
+
+
+
 
 
