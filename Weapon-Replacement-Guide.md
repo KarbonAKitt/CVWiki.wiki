@@ -47,7 +47,7 @@ Tools needed:
 
 ![](https://i.imgur.com/fMpEVua.png)
 
-8.- Create the appropriate references:
+8.- Create the appropriate references, drag the textures in the correct folder path in unreal engine:
 
 ![](https://i.imgur.com/tbxxzYi.png)
 
