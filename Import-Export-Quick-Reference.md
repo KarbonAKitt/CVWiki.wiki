@@ -105,5 +105,18 @@ _Bold text indicates difference from default settings._
 * Advanced Settings
     * Reorient bones -> False
     * Don't conjugate root bone -> False
-## 3DS Max FBX Export Settings
+## 3DS Max FBX Export Settings (All Default)
+* Include
+    * Geometry
+    * Animation
+    * Cameras
+    * Lights
+    * Embed Media
+* Advanced Options
+    * Units
+    * Axis Conversion
+    * UI
+    * FBX File Format
+* Information
+    * Seriously, all default, this is a lot to type out for no change.
 ## Unreal Engine Editor FBX Import Settings
