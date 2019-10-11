@@ -108,15 +108,34 @@ _Bold text indicates difference from default settings._
 ## 3DS Max FBX Export Settings (All Default)
 * Include
     * Geometry
+        * Smoothing Groups
+        * Split per-vertex Normals
+        * Tangents and Binormals
+        * TurboSmooth
+        * Preserve Instances
+        * Selection Sets
+        * Convert Deforming Dummies to Bones
+        * Triangulate
+        * Preserve edge orientation
     * Animation
+        * Animation
     * Cameras
+        * Cameras
     * Lights
+        * Lights
     * Embed Media
+        * Embed Media
 * Advanced Options
     * Units
+        * Automatic
     * Axis Conversion
+        * Up Axis
     * UI
+        * Show Warning Manager
+        * Generate Log Data
     * FBX File Format
+        * Type
+        * Version
 * Information
     * Seriously, all default, this is a lot to type out for no change.
 ## Unreal Engine Editor FBX Import Settings (Literally 1 Change)
