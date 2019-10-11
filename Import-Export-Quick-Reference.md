@@ -1,4 +1,4 @@
-Bold text indicates difference from default settings.
+_Bold text indicates difference from default settings._
 ## Blender 2.80 PSK Import Settings
 * All
 * Reorient bones - > False
