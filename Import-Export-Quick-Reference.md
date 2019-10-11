@@ -119,4 +119,34 @@ _Bold text indicates difference from default settings._
     * FBX File Format
 * Information
     * Seriously, all default, this is a lot to type out for no change.
-## Unreal Engine Editor FBX Import Settings
+## Unreal Engine Editor FBX Import Settings (Literally 1 Change)
+* Mesh
+    * Skeletal Mesh
+    * Import Mesh
+    * Skeleton
+    * Update Skeleton Reference
+    * Use T0As Ref Pose
+    * Import Meshes in Bone Hierarchy
+    * Import Morph Targets
+    * Keep Overlapping Vertices
+    * Import Mesh LODs
+    * **Normal Import Method -> Normals and Tangents**
+    * Normal Generation Method
+    * Create Physics Asset
+    * Physics Asset
+* Animation
+    * That's a lot of settings.
+* Transform
+    * Import Translation
+    * Import Rotation
+    * Import Uniform Scale
+* Miscellaneous
+    * Convert Scene
+    * Force Front XAxis
+    * Convert Scene Unit
+    * Override Full Name
+* Material
+    * Search Location
+    * Base Material Name
+    * Import Materials
+    * Import Textures
