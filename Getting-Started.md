@@ -26,9 +26,9 @@ There are quite a few programs that can be used to create mods for Code Vein, he
 * Wwise *.BNK File Extractor: https://github.com/eXpl0it3r/bnkextr/releases
 
 # Extracting Game Files
-Before you can begin creating mods for Code Vein, you must understand how the game files are stored.
+To get assets for editing and finding references, you will need to extract Code Vein's pak files. While you can extract a single file at a time, it is recommended to extract all files to a separate folder for convenience.
 
-Code Vein uses Unreal Engine 4.18
+Note the files generated with the following method will not be directly editable. The files will be in .uasset, .ubulk, and .uexp format, which will need to be converted into their proper file types if they can be for further use.
 
 # Setting Up Unreal Engine
 * With the Epic Games Launcher installed, navigate to the _**Unreal Engine**_ tab, and then the _**Library**_ sub-tab.
