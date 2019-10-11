@@ -29,3 +29,22 @@ There are quite a few programs that can be used to create mods for Code Vein, he
 Before you can begin creating mods for Code Vein, you must understand how the game files are stored.
 
 Code Vein uses Unreal Engine 4.18
+
+# Setting up Unreal Engine
+* With the Epic Games Launcher installed, navigate to the _Unreal Engine_ tab, and then the _Library_ sub-tab.
+
+![Tabs](https://cdn.discordapp.com/attachments/113148557258657792/632034733399736320/Screenshot_1.png)
+
+* Here you will install **Unreal Engine Version 4.18.3** by clicking the _**+**_ icon next to _**ENGINE VERSIONS**_. This will default to the latest version of Unreal Engine.
+
+![+](https://cdn.discordapp.com/attachments/113148557258657792/632036720119906346/unknown.png)
+
+* Change the version to **4.18.3** by clicking the small arrow next to the current version, and finding _**4.18.3**_ in the drop-down list.
+
+![version](https://cdn.discordapp.com/attachments/113148557258657792/632037403842052126/unknown.png)
+
+* With the proper version selected, click the install button to install **Unreal Engine Version 4.18.3.** 
+
+![install](https://cdn.discordapp.com/attachments/113148557258657792/632037934715109395/unknown.png)
+
+*Select your installation folder, somewhere with at least **10GB** of free space, and wait for the installation to complete before proceeding.
