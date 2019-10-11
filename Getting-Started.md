@@ -33,16 +33,27 @@ Below are two methods to extract .pak files
 ### The unrealpak.exe Extract-All Method 
 * [Download **unrealpak-bundle.zip** with the bundled extract and pack script here.](https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip)
 * Unpack the archive you downloaded anywhere you want.
-* Select and drag any of the **.pak** files from Code Vein's install directory, usually `C:\Program Files (x86)\Steam\steamapps\common\CODE VEIN\Content\Paks\` onto Extract-Pak.bat
+* Select and drag any of the **.pak** files from Code Vein's install directory, usually `C:\Program Files (x86)\Steam\steamapps\common\CODE VEIN\Content\Paks\` onto **Extract-Pak.bat**.
+
+![Click AND Drag](https://cdn.discordapp.com/attachments/113148557258657792/632081820799991830/unknown.png)
+
 * The extracted files will be placed into the same folder, this may take several seconds to minutes to finish.
 
 ### The umodel Individual-Extract Method 
 * If you wish to extract a single uasset or folder file at a time, **umodel** can be used to export them.
 * [Download umodel here and launch it from **umodel.exe**](https://www.gildor.org/en/projects/umodel)
-* Change the _**Path to game files**_ to your Code Vein installation folder, usually `C:\Program Files (x86)\Steam\steamapps\common\CODE VEIN`.
+* When umodel opens, change the _**Path to game files**_ to your Code Vein installation folder, usually `C:\Program Files (x86)\Steam\steamapps\common\CODE VEIN`before pressing _**OK**_.
+
+![path](https://cdn.discordapp.com/attachments/113148557258657792/632082352033628170/unknown.png)
+
 * Locate the folder or asset you want to extract from within umodel's GUI.
-* For single assets, **right-click** the item in umodel and select _**Save packages**_ from the drop-down menu.
-* For whole folders, **right-click** the folder in umodel and select _**Save folder**_ packages from the drop-down menu.
+* For single assets, **right-click** the item in umodel and select _**Save packages**_ from the drop-down menu. Set the location you want the exported files to go to before pressing _**OK**_.
+
+![single item](https://cdn.discordapp.com/attachments/113148557258657792/632082932496072706/unknown.png)
+
+* For whole folders, **right-click** the folder in umodel and select _**Save folder**_ packages from the drop-down menu. Set the location you want the exported files to go to before pressing _**OK**_.
+
+![whole folders](https://cdn.discordapp.com/attachments/113148557258657792/632083213317046282/unknown.png)
 
 # Setting Up Unreal Engine
 * With the Epic Games Launcher installed, navigate to the _**Unreal Engine**_ tab, and then the _**Library**_ sub-tab.
