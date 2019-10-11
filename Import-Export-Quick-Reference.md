@@ -19,10 +19,10 @@ The following are settings you will need to change when importing or exporting.
     * Tangent Space -> True
 * Armatures
     * Add Lead Bones -> False
-## 3DS Max PSK Import Settings (All Default)
+## 3DS Max PSK Import Settings
 * No change.
-## 3DS Max FBX Export Settings (All Default)
+## 3DS Max FBX Export Settings
 * No change.
-## Unreal Engine Editor FBX Import Settings (Literally 1 Change)
+## Unreal Engine Editor FBX Import Settings
 * Mesh
     * Normal Import Method -> Normals and Tangents
