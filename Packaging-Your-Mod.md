@@ -1,5 +1,5 @@
 ### Disclaimer!
-This page assumes you have already imported and linked all the assets in your project, and you are ready to create the final **.pak** file.
+This page assumes you have already imported and linked all the assets in your project, and you are ready to create the final **.pak** file. **Make sure all your assets in unreal editor are saved before continuing!**
 
 ### Changing How UE4 Packages Files
 * Before we can package our project, we need to change some settings in the Unreal Engine Editor.
@@ -20,7 +20,6 @@ This page assumes you have already imported and linked all the assets in your pr
 ![package menu](https://cdn.discordapp.com/attachments/113148557258657792/632088663429349386/unknown.png)
 
 * A folder dialog will pop up for you to select the location of where you want the packaged files. We recommend creating a new folder to keep these files separate. Remember this location for a future step.
-
 * After pressing _**OK**_ at the folder dialog, Unreal Engine will begin packaging your project files into **.uassets**. A popup will be displayed in the lower-right of the window while this is happening. **Do not** make changes to the project until this is complete.
 
 ![this can take a minute too](https://cdn.discordapp.com/attachments/113148557258657792/632090236507127809/unknown.png)
@@ -29,4 +28,21 @@ This page assumes you have already imported and linked all the assets in your pr
 
 ![finally](https://cdn.discordapp.com/attachments/113148557258657792/632091215365668874/unknown.png)
 
-* 
+# Creating the .pak
+* Create a new folder somewhere safe and separate, name it with the name you want your **.pak** file to be, for example, `MyIronPipeMod`.
+* Inside this folder, create a new folder named `CodeVein`.
+
+![No spaces!](https://cdn.discordapp.com/attachments/113148557258657792/632095921215373372/unknown.png)
+
+* Now, navigate to the folder you selected for packaging from the previous step in your file browser.
+* Unreal Engine Editor will have generated a _**WindowsNoEditor**_ folder here, and several folders and files inside that.
+*One of the folders there has the same name as your Unreal Engine project, and contains a `Content` folder.
+* Copy that `Content` folder from the project folder to inside the `CodeVein` folder you just created elsewhere.
+
+![CTRL+C, CTRL+V](https://cdn.discordapp.com/attachments/113148557258657792/632097500828008458/unknown.png)
+
+* Now, here you will have to make note of the files you actually want changed. The `Content` folder you just copied over has all of the files in your unreal project, the important ones, and the dummy-placeholder-reference ones.
+* Unless you want to overwrite the game's version of a file with a non functional dummy one, you will need to **delete** those files from your `Content` folder.
+* Say you have a mod that only changes something's model, but doesn't change the materials or textures. You will want to delete everything from the `Content` folder except for that model so nothing else gets replaced. That means delete all the materials, material instances, skeletons, textures, and physics assets that may be in those folders. They've done their job, Unreal Engine Editor created all the linking when you packaged the files, and they are no longer needed and **will** cause problems if left.
+* A single file may have turned into two or three files with different extensions. Treat them as if they were one file. If you want to keep `SK_IronPipe` and it turned into `SK_IronPipe.uasset` and `SK_IronPipe.uexp`, keep both files.
+* Seriously, delete anything you don't want replaced.
