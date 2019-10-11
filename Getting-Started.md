@@ -47,4 +47,4 @@ Code Vein uses Unreal Engine 4.18
 
 ![install](https://cdn.discordapp.com/attachments/113148557258657792/632037934715109395/unknown.png)
 
-*Select your installation folder, somewhere with at least **10GB** of free space, and wait for the installation to complete before proceeding.
+* Select your installation folder, somewhere with at least **10GB** of free space, and wait for the installation to complete before proceeding.
