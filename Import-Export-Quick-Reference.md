@@ -4,7 +4,7 @@
 * Reorient directly -> False
 * Split UV data -> False
 * Don't invert root bone -> True
-* Scale down -> False
+* **Scale down -> False**
 Bone length ratio -> 0.40
 Alt. bone length. -> 5.00
 ## Blender 2.80 FBX Export Settings
