@@ -4,12 +4,8 @@ There are quite a few programs that can be used to create mods for Code Vein, he
 ## For Just About Everything:
 * Umodel Viewer: https://www.gildor.org/en/projects/umodel
 * Unreal Engine 4.18.3: https://www.unrealengine.com/download
-* UnrealPak: //(Comes with UE4)
-    * UnrealPak Script: //TODO: Upload the .pak scripts
-* QuickBMS: https://aluigi.altervista.org/quickbms.htm
-    * QuickBMS .pak Script: https://aluigi.altervista.org/bms/unreal_tournament_4.bms
-* u4pak: https://github.com/panzi/u4pak
-    * python: https://github.com/panzi/u4pak
+* UnrealPak with Scripts: https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip
+
 ## For 3D Editing:
 * Blender (Free): https://www.blender.org/download/
     * Blender PSK Plugin: https://github.com/Befzz/blender3d_import_psk_psa
@@ -32,21 +28,21 @@ To get assets for editing and finding references, you will need to extract Code 
 
 Note the files generated with the following method will not be directly editable. The files will be in .uasset, .ubulk, and .uexp format, which will need to be converted into their proper file types if they can be for further use.
 
-Below are two methods to extract the .pak files
+Below are two methods to extract .pak files
 
 ### The unrealpak.exe Extract-All Method 
-* Download **unrealpak-bundle.zip** with the bundled extract and pack script here.
+* [Download **unrealpak-bundle.zip** with the bundled extract and pack script here.](https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip)
 * Unpack the archive you downloaded anywhere you want.
 * Select and drag any of the **.pak** files from Code Vein's install directory onto Extract-Pak.bat
 * The extracted files will be placed into the same folder, this may take several seconds to minutes to finish.
 
 ### The umodel Individual-Extract Method 
 * If you wish to extract a single uasset or folder file at a time, **umodel** can be used to export them.
-* Download umodel here and launch it from **umodel.exe**
+* [Download umodel here and launch it from **umodel.exe**](https://www.gildor.org/en/projects/umodel)
 * Change the _**Path to game files**_ to your Code Vein installation folder, usually `C:\Program Files (x86)\Steam\steamapps\common\CODE VEIN`.
 * Locate the folder or asset you want to extract from within umodel's GUI.
-* For single assets, **right click** the item in umodel and select _**Save packages**_ from the drop-down menu.
-* For whole folders, **right click** the folder in umodel and select _**Save folder**_ packages from the drop-down menu.
+* For single assets, **right-click** the item in umodel and select _**Save packages**_ from the drop-down menu.
+* For whole folders, **right-click** the folder in umodel and select _**Save folder**_ packages from the drop-down menu.
 
 # Setting Up Unreal Engine
 * With the Epic Games Launcher installed, navigate to the _**Unreal Engine**_ tab, and then the _**Library**_ sub-tab.
