@@ -1,7 +1,7 @@
 ### Disclaimer!
 This page assumes you have already imported and linked all the assets in your project, and you are ready to create the final **.pak** file. **Make sure all your assets in unreal editor are saved before continuing!**
 
-### Changing How UE4 Packages Files
+# Changing How UE4 Packages Files
 * Before we can package our project, we need to change some settings in the Unreal Engine Editor.
 * With your project open in the editor, find the _**Settings **_drop-down menu in the main window and select _**Project Settings...**_
 
