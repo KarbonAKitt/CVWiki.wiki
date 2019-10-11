@@ -82,6 +82,28 @@ _Bold text indicates difference from default settings._
     * Force Start/End Keying -> True
     * Sampling Rate -> 1.00
     * Simplify -> 1.00
-## 3DS Max PSK Import Settings
+## 3DS Max PSK Import Settings (All Default)
+* Mesh Import
+    * See-Thru Mesh -> False
+    * Load skeleton only -> False
+* Animation Import
+    * Update animation length -> True
+    * Fix loop animation -> False
+    * Play animation -> False
+    * Import at slider position - False
+    * Translation mode -> Use from AnimSet
+* Materials
+    * Path to materials -> False (Optional, can be set up later)
+    * Look in subfolders -> True
+    * On missing texture -> do nothing
+* Mesh Settings
+    * Bone size -> 0.5
+    * Mesh scale -> 1.0
+    * Reposition existing bones -> True
+    * Mesh rotation -> Yaw: 0, Pitch: 0, Roll: 0 
+    * Mesh offset -> X: 0.0, Y: 0.0, Z: 0.0
+* Advanced Settings
+    * Reorient bones -> False
+    * Don't conjugate root bone -> False
 ## 3DS Max FBX Export Settings
 ## Unreal Engine Editor FBX Import Settings
