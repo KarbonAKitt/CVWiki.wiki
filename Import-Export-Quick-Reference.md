@@ -5,8 +5,8 @@
 * Split UV data -> False
 * Don't invert root bone -> True
 * **Scale down -> False**
-Bone length ratio -> 0.40
-Alt. bone length. -> 5.00
+* Bone length ratio -> 0.40
+* Alt. bone length. -> 5.00
 ## Blender 2.80 FBX Export Settings
 * Main
     * Selected Objects -> Preference, if True make sure you select exactly what you want in Object Mode
