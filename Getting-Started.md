@@ -3,7 +3,7 @@ There are quite a few programs that can be used to create mods for Code Vein, he
 
 ## For Just About Everything:
 * Umodel Viewer: https://www.gildor.org/en/projects/umodel
-* Unreal Engine 4.18: https://www.unrealengine.com/download
+* Unreal Engine 4.18.3: https://www.unrealengine.com/download
 * UnrealPak: //(Comes with UE4)
     * UnrealPak Script: //TODO: Upload the .pak scripts
 * QuickBMS: https://aluigi.altervista.org/quickbms.htm
@@ -31,7 +31,7 @@ Before you can begin creating mods for Code Vein, you must understand how the ga
 Code Vein uses Unreal Engine 4.18
 
 # Setting up Unreal Engine
-* With the Epic Games Launcher installed, navigate to the _Unreal Engine_ tab, and then the _Library_ sub-tab.
+* With the Epic Games Launcher installed, navigate to the _**Unreal Engine**_ tab, and then the _**Library**_ sub-tab.
 
 ![Tabs](https://cdn.discordapp.com/attachments/113148557258657792/632034733399736320/Screenshot_1.png)
 
@@ -48,3 +48,14 @@ Code Vein uses Unreal Engine 4.18
 ![install](https://cdn.discordapp.com/attachments/113148557258657792/632037934715109395/unknown.png)
 
 * Select your installation folder, somewhere with at least **10GB** of free space, and wait for the installation to complete before proceeding.
+
+# Creating a Mod Project in UE4
+Example projects will be provided in this repository, but if you would like to create your own, you can follow these steps.
+
+* To create a project, you first need to launch **Unreal Engine 4.18.3** from the **Epic Games Launcher.** This will start loading **Unreal Editor** and bring up a _New Project_ prompt.
+
+* The project name and folder location can be anything you want, what is important here is that you choose to make a _**Blank**_ project with _**No Starter Content**_ before pressing _**Create Project**_ to continue.
+
+![project settings](https://cdn.discordapp.com/attachments/113148557258657792/632049738740662272/unknown.png)
+
+* The editor will now load your new empty project, from here you can start importing and organizing the assets your mod will use.
