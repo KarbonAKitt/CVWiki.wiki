@@ -1,3 +1,4 @@
+Bold text indicates difference from default settings.
 ## Blender 2.80 PSK Import Settings
 * All
 * Reorient bones - > False
