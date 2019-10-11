@@ -33,7 +33,7 @@ Below are two methods to extract .pak files
 ### The unrealpak.exe Extract-All Method 
 * [Download **unrealpak-bundle.zip** with the bundled extract and pack script here.](https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip)
 * Unpack the archive you downloaded anywhere you want.
-* Select and drag any of the **.pak** files from Code Vein's install directory onto Extract-Pak.bat
+* Select and drag any of the **.pak** files from Code Vein's install directory, usually `C:\Program Files (x86)\Steam\steamapps\common\CODE VEIN\Content\Paks\` onto Extract-Pak.bat
 * The extracted files will be placed into the same folder, this may take several seconds to minutes to finish.
 
 ### The umodel Individual-Extract Method 
