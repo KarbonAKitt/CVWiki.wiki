@@ -28,7 +28,7 @@ This page assumes you have already imported and linked all the assets in your pr
 
 ![finally](https://cdn.discordapp.com/attachments/113148557258657792/632091215365668874/unknown.png)
 
-# Creating the .pak
+# Prepping Folders for the .pak
 * Create a new folder somewhere safe and separate, name it with the name you want your **.pak** file to be, for example, `MyIronPipeMod`.
 * Inside this folder, create a new folder named `CodeVein`.
 
@@ -46,3 +46,12 @@ This page assumes you have already imported and linked all the assets in your pr
 * Say you have a mod that only changes something's model, but doesn't change the materials or textures. You will want to delete everything from the `Content` folder except for that model so nothing else gets replaced. That means delete all the materials, material instances, skeletons, textures, and physics assets that may be in those folders. They've done their job, Unreal Engine Editor created all the linking when you packaged the files, and they are no longer needed and **will** cause problems if left.
 * A single file may have turned into two or three files with different extensions. Treat them as if they were one file. If you want to keep `SK_IronPipe` and it turned into `SK_IronPipe.uasset` and `SK_IronPipe.uexp`, keep both files.
 * Seriously, delete anything you don't want replaced.
+
+#Creating the .pak
+* (For the final step, you will need **unrealpak-bundle.zip**, which can be downloaded by clicking here.)[https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip]
+* Unpack the **unrealpak-bundle.zip** archive you downloaded anywhere you want.
+* Now, drag the folder you created with your mod name onto **Create-Pak.bat**.
+
+![One final drag](https://cdn.discordapp.com/attachments/113148557258657792/632103114962501642/unknown.png)
+
+* A **.pak** file with the same name as your folder will be created. This final **.pak** is your mod.
