@@ -35,7 +35,8 @@ Tools needed:
 
 ![](https://i.imgur.com/aXZpgIi.gif)
 
-* Delete the UV_SINGLE UV Map
+4.1.-
+* If you are using Blender 2.79 you will more likely end up with 2 different UV Maps after merging the meshses, delete the empty UV Map or you will end up with a texture-less, white model.
 
 ![](https://i.imgur.com/3SdFMP6.png)
 
