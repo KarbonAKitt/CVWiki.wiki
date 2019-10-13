@@ -48,7 +48,7 @@ This page assumes you have already imported and linked all the assets in your pr
 * Seriously, delete anything you don't want replaced.
 
 # Creating the .pak
-* (For the final step, you will need **unrealpak-bundle.zip**, which can be downloaded by clicking here.)[https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip]
+* [For the final step, you will need **unrealpak-bundle.zip**, which can be downloaded by clicking here.](https://github.com/KarbonAKitt/CVWiki/blob/master/unrealpak-bundle.zip)
 * Unpack the **unrealpak-bundle.zip** archive you downloaded anywhere you want.
 * Now, drag the folder you created with your mod name onto **Create-Pak.bat**.
 
