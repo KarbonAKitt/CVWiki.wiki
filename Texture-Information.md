@@ -11,7 +11,7 @@ Furthermore, textures may use their color channels differently than for pure col
 * **_S**
     * This can be either a subsurface color map when used in relation to skin, or a some type of mask for everything else.
     * In the case of skin, the channels code for their own color, which will show when light shines through the skin.
-    * For everything else the red, green, and blue channels are unknown.
+    * For everything else the red, green, and blue channels are uncertain.
     * Change Compression Settings in UE4 to **Masks** for uses other than skin.
 * **_U**
     * This is a composite map used for PBR shading, each channel has a different use.
