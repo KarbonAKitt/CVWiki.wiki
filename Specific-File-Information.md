@@ -1,5 +1,5 @@
 # Textures
-When you export a texture through umodel, the default format is a targa **.tga**. However, when you import textures into unreal engine, they can be in any of the following formats: **.bmp**, **.float**, **.pcx**, **.psd**, **.tga**, **.jpg**, **.exr**, **.dds**, or **.hdr**!
+When you export a texture through umodel, the default format is a targa **.tga**. However, when you import textures into unreal engine, they can be in any of the following formats: **.bmp**, **.float**, **.pcx**, **.psd**, **.tga**, **.jpg**, **.exr**, **.dds**, or **.hdr**.
 
 Furthermore, textures may use their color channels differently than for pure color. Below are the channel specifications for textures with the the following suffixes:
 * _C
@@ -19,4 +19,5 @@ Furthermore, textures may use their color channels differently than for pure col
     * Blue is Ambient Occlusion, which is a baked self-shadow map.
 * _ID
     * This is a color tint mask used to control recoloring specific parts of a mesh
-    * Rather than rgb channels, it is best to think of this one in terms of Red, Blue, Cyan, Yellow, Pink, and Green. Those colors correspond to color slots 1-6 in that order.
+    * Rather than rgb channels, it is best to think of this one in terms of Red, Blue, Cyan, Yellow, Magenta, and Green. Those colors correspond to color slots 1-6 in that order.
+    * In hex, those are: #ff0000, #0000ff, #00ffff, #ffff00, #ff00ff, and #00ff00.
