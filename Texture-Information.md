@@ -1,4 +1,3 @@
-# Textures
 When you export a texture through umodel, the default format is a targa **.tga**. However, when you import textures into unreal engine, they can be in any of the following formats: **.bmp**, **.float**, **.pcx**, **.psd**, **.tga**, **.jpg**, **.exr**, **.dds**, or **.hdr**.
 
 Furthermore, textures may use their color channels differently than for pure color. Below are the channel specifications for textures with the the following suffixes:
